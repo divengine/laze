@@ -35,7 +35,7 @@ class laze
      * Version of the library.
      * @var string
      */
-    private static string $__version = '1.1.1'; 
+    private static string $__version = '1.1.2'; 
 	
     /**
      * Store for lazy immutable values.

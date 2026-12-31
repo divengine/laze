@@ -126,16 +126,12 @@ class BasicTest extends TestCase
 		// Reset the state of laze between tests
 		$reflection = new \ReflectionClass(laze::class);
 
-		$storeProperty = $reflection->getProperty('store');
-		$storeProperty->setAccessible(true);
-		$storeProperty->setValue($reflection, []);
-
-		$constraintsProperty = $reflection->getProperty('constraints');
-		$constraintsProperty->setAccessible(true);
-		$constraintsProperty->setValue($reflection, []);
-
-		$evaluatedProperty = $reflection->getProperty('evaluated');
-		$evaluatedProperty->setAccessible(true);
-		$evaluatedProperty->setValue($reflection, []);
+		foreach (['store', 'constraints', 'evaluated'] as $name) {
+			$property = $reflection->getProperty($name);
+			if (PHP_VERSION_ID < 80100) {
+				$property->setAccessible(true); // no effect, and deprecated in 8.5, since PHP 8.1
+			}
+			$property->setValue(null, []);
+		}
 	}
 }
