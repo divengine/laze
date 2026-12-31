@@ -1,4 +1,4 @@
-# Div PHP Laze
+# Divengine PHP Laze
 
 [![Latest Stable Version](https://poser.pugx.org/divengine/laze/v)](https://packagist.org/packages/divengine/laze) [![Total Downloads](https://poser.pugx.org/divengine/laze/downloads)](https://packagist.org/packages/divengine/laze) [![Latest Unstable Version](https://poser.pugx.org/divengine/laze/v/unstable)](https://packagist.org/packages/divengine/laze) [![License](https://poser.pugx.org/divengine/laze/license)](https://packagist.org/packages/divengine/laze) [![PHP Version Require](https://poser.pugx.org/divengine/laze/require/php)](https://packagist.org/packages/divengine/laze)
 

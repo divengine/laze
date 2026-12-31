@@ -6,7 +6,7 @@ and the value is computed on first read and then cached.
 ## Quick links
 
 - [Installation](Installation.md)
-- [Div PHP Laze](Div%20PHP%20Laze.md)
+- [Divengine PHP Laze](Divengine%20PHP%20Laze.md)
 - [Best practices](Best%20practices.md)
 - [FAQ](FAQ.md)
 

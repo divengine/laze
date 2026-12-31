@@ -76,7 +76,7 @@ jobs:
         with:
           tag_name: ${{ steps.meta.outputs.tag }}
           target_commitish: ${{ github.sha }}
-          name: Div PHP Laze ${{ steps.meta.outputs.version }}
+          name: Divengine PHP Laze ${{ steps.meta.outputs.version }}
           body_path: ${{ steps.notes.outputs.path }}
           files: build/laze-${{ steps.meta.outputs.version }}.zip
           fail_on_unmatched_files: true
