@@ -1,4 +1,4 @@
-# Div PHP Laze
+# Divengine PHP Laze
 
 Laze is a PHP library for lazy immutable values. You define a key with a closure,
 and the closure is evaluated on first read. After evaluation, the value is

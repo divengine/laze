@@ -3,7 +3,7 @@
 namespace divengine;
 
 /**
- * [[]] Div PHP Laze
+ * [[]] Divengine PHP Laze
  *
  * A PHP library for defining lazy immutable values. Values are set as closures 
  * and only materialize upon first access, ensuring efficient and controlled
